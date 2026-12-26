@@ -30,7 +30,6 @@ Releases are tag-driven. Push a `vX.Y.Z` tag and GitHub Actions handles validati
 Supported release targets are built by `make build-all`:
 
 ```text
-darwin/amd64
 darwin/arm64
 linux/amd64
 linux/arm64
